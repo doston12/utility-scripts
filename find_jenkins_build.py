@@ -111,7 +111,8 @@ def write_csv(path: str, rows: List[List[str]]) -> None:
         writer.writerows(rows)
 
 
-DEFAULT_JOB_URL = "http://jenkins.eng.cspi.com:8080/job/PL_AZT/job/devel"
+# make sure to change that to default value
+DEFAULT_JOB_URL = "http://jenkins.eng.x.x:8080/job/x/job/x"
 
 
 def main() -> int:
